@@ -1,14 +1,14 @@
 {
-  "native_source_commit": "1a22131635d2480c5ef164b72b29d2be34f2d7da",
-  "native_source_tree": "f9c51a84a7856bbcdfa502cc505c6d6b9bfa121c",
+  "native_source_commit": "c391496bc9864fb962a9e9ab74986e8722ba795f",
+  "native_source_tree": "c174ac088d5505c377a85bb35da3462c246f0272",
   "repository": "https://github.com/plurimath/plurimath-rs",
-  "cargo_lock_sha256": "96ff1469147cca8ba47d374511ffec1f508ca4a109fd3c2be348cbc201c7948f",
-  "source_status": "Integrated public plurimath-rs 1a22131 (fc92390 plus the UnitsML sr/rad prefix, multi-unit and '/' XML fixes, on parsanol 1.5.9 from crates.io as the single SDK). R's final source seal for this commit is pending; full_facade_complete stays false until it is sealed.",
+  "cargo_lock_sha256": "56ef665f6fbc1c029e016c9e5cec2498ea401397f47858d45a3f7d78bd4355ff",
+  "source_status": "Integrated public plurimath-rs c391496 (963b74b plus the plurimath 0.12 writer parity of plurimath-rs#54–#57: the quoted AsciiMath uncertainty call, operatorname for lcm and glb, a table's OMML delimiter order, OMML color run properties). R's final source seal for this commit is pending; full_facade_complete stays false until it is sealed.",
   "component": "facade",
   "manifest": "plurimath-facade/Cargo.toml",
   "features": [],
   "source_provenance_sha256": "d17d6aca7517d6bc7ee2d8b446f13d492cdb3ca65facff98a237f89c11cfeab7",
-  "source_profile_sha256": "9e306817799f4aa335cbaf0739072dc74a30d0bef15da53f84bd5ccef2815c35",
+  "source_profile_sha256": "391683150fdb81d7b6d7e98733c7e4d51756f1bcd838760061f808751cfdcada",
   "text_followup87_sha256": "2b3605445e94025125f8155e7642dcd9919cb8f658baf54c8d6da5ad7ec238a0",
   "full_facade_complete": false
 }
