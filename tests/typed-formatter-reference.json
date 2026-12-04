@@ -6,9 +6,9 @@
         "schema": "plurimath.ruby-values/1",
         "producer": {
           "implementation": "plurimath-ruby",
-          "source_commit": "0a1df68a5903d43da13b1e1ef85b6c0523feb1b4",
-          "runtime": "ruby 4.0.1 (2026-01-13 revision e04267a14b) +PRISM [x86_64-linux]",
-          "codec_sha256": "c5d979444fc03bdb11ad15f614ac4176d4d74bd3c13d350f7bfb14b5d7ab963a",
+          "source_commit": "14daaffd675cd8339a40deb0082ae63ed20ffb0e",
+          "runtime": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
+          "codec_sha256": "e8beeb416dc646f57eed402168a46962ff425e8e5d0a6d11675f1d7e813241ce",
           "identity": "typed-value-tree; object identity is not represented"
         },
         "root": [
@@ -93,7 +93,7 @@
           "output": "1,234.56"
         },
         "mathml": {
-          "output": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mstyle displaystyle=\"true\">\n    <mn>1,234.56</mn>\n  </mstyle>\n</math>\n"
+          "output": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" displaystyle=\"true\">\n  <mn>1,234.56</mn>\n</math>\n"
         },
         "omml": {
           "output": "<m:oMathPara xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mo=\"http://schemas.microsoft.com/office/mac/office/2008/main\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\">\n  <m:oMath>\n    <m:r>\n      <m:t>1,234.56</m:t>\n    </m:r>\n  </m:oMath>\n</m:oMathPara>\n"
@@ -106,9 +106,9 @@
         "schema": "plurimath.ruby-values/1",
         "producer": {
           "implementation": "plurimath-ruby",
-          "source_commit": "0a1df68a5903d43da13b1e1ef85b6c0523feb1b4",
-          "runtime": "ruby 4.0.1 (2026-01-13 revision e04267a14b) +PRISM [x86_64-linux]",
-          "codec_sha256": "c5d979444fc03bdb11ad15f614ac4176d4d74bd3c13d350f7bfb14b5d7ab963a",
+          "source_commit": "14daaffd675cd8339a40deb0082ae63ed20ffb0e",
+          "runtime": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
+          "codec_sha256": "e8beeb416dc646f57eed402168a46962ff425e8e5d0a6d11675f1d7e813241ce",
           "identity": "typed-value-tree; object identity is not represented"
         },
         "root": [
@@ -193,7 +193,7 @@
           "output": "1,234"
         },
         "mathml": {
-          "output": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mstyle displaystyle=\"true\">\n    <mn>1,234</mn>\n  </mstyle>\n</math>\n"
+          "output": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" displaystyle=\"true\">\n  <mn>1,234</mn>\n</math>\n"
         },
         "omml": {
           "output": "<m:oMathPara xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mo=\"http://schemas.microsoft.com/office/mac/office/2008/main\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\">\n  <m:oMath>\n    <m:r>\n      <m:t>1,234</m:t>\n    </m:r>\n  </m:oMath>\n</m:oMathPara>\n"
@@ -206,9 +206,9 @@
         "schema": "plurimath.ruby-values/1",
         "producer": {
           "implementation": "plurimath-ruby",
-          "source_commit": "0a1df68a5903d43da13b1e1ef85b6c0523feb1b4",
-          "runtime": "ruby 4.0.1 (2026-01-13 revision e04267a14b) +PRISM [x86_64-linux]",
-          "codec_sha256": "c5d979444fc03bdb11ad15f614ac4176d4d74bd3c13d350f7bfb14b5d7ab963a",
+          "source_commit": "14daaffd675cd8339a40deb0082ae63ed20ffb0e",
+          "runtime": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
+          "codec_sha256": "e8beeb416dc646f57eed402168a46962ff425e8e5d0a6d11675f1d7e813241ce",
           "identity": "typed-value-tree; object identity is not represented"
         },
         "root": [
@@ -330,9 +330,9 @@
         "schema": "plurimath.ruby-values/1",
         "producer": {
           "implementation": "plurimath-ruby",
-          "source_commit": "0a1df68a5903d43da13b1e1ef85b6c0523feb1b4",
-          "runtime": "ruby 4.0.1 (2026-01-13 revision e04267a14b) +PRISM [x86_64-linux]",
-          "codec_sha256": "c5d979444fc03bdb11ad15f614ac4176d4d74bd3c13d350f7bfb14b5d7ab963a",
+          "source_commit": "14daaffd675cd8339a40deb0082ae63ed20ffb0e",
+          "runtime": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
+          "codec_sha256": "e8beeb416dc646f57eed402168a46962ff425e8e5d0a6d11675f1d7e813241ce",
           "identity": "typed-value-tree; object identity is not represented"
         },
         "root": [
@@ -417,7 +417,7 @@
           "output": "1,234"
         },
         "mathml": {
-          "output": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mstyle displaystyle=\"true\">\n    <mn>1,234</mn>\n  </mstyle>\n</math>\n"
+          "output": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" displaystyle=\"true\">\n  <mn>1,234</mn>\n</math>\n"
         },
         "omml": {
           "output": "<m:oMathPara xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mo=\"http://schemas.microsoft.com/office/mac/office/2008/main\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\">\n  <m:oMath>\n    <m:r>\n      <m:t>1,234</m:t>\n    </m:r>\n  </m:oMath>\n</m:oMathPara>\n"
@@ -430,9 +430,9 @@
         "schema": "plurimath.ruby-values/1",
         "producer": {
           "implementation": "plurimath-ruby",
-          "source_commit": "0a1df68a5903d43da13b1e1ef85b6c0523feb1b4",
-          "runtime": "ruby 4.0.1 (2026-01-13 revision e04267a14b) +PRISM [x86_64-linux]",
-          "codec_sha256": "c5d979444fc03bdb11ad15f614ac4176d4d74bd3c13d350f7bfb14b5d7ab963a",
+          "source_commit": "14daaffd675cd8339a40deb0082ae63ed20ffb0e",
+          "runtime": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
+          "codec_sha256": "e8beeb416dc646f57eed402168a46962ff425e8e5d0a6d11675f1d7e813241ce",
           "identity": "typed-value-tree; object identity is not represented"
         },
         "root": [
@@ -553,9 +553,9 @@
         "schema": "plurimath.ruby-values/1",
         "producer": {
           "implementation": "plurimath-ruby",
-          "source_commit": "0a1df68a5903d43da13b1e1ef85b6c0523feb1b4",
-          "runtime": "ruby 4.0.1 (2026-01-13 revision e04267a14b) +PRISM [x86_64-linux]",
-          "codec_sha256": "c5d979444fc03bdb11ad15f614ac4176d4d74bd3c13d350f7bfb14b5d7ab963a",
+          "source_commit": "14daaffd675cd8339a40deb0082ae63ed20ffb0e",
+          "runtime": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
+          "codec_sha256": "e8beeb416dc646f57eed402168a46962ff425e8e5d0a6d11675f1d7e813241ce",
           "identity": "typed-value-tree; object identity is not represented"
         },
         "root": [
@@ -677,9 +677,9 @@
         "schema": "plurimath.ruby-values/1",
         "producer": {
           "implementation": "plurimath-ruby",
-          "source_commit": "0a1df68a5903d43da13b1e1ef85b6c0523feb1b4",
-          "runtime": "ruby 4.0.1 (2026-01-13 revision e04267a14b) +PRISM [x86_64-linux]",
-          "codec_sha256": "c5d979444fc03bdb11ad15f614ac4176d4d74bd3c13d350f7bfb14b5d7ab963a",
+          "source_commit": "14daaffd675cd8339a40deb0082ae63ed20ffb0e",
+          "runtime": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
+          "codec_sha256": "e8beeb416dc646f57eed402168a46962ff425e8e5d0a6d11675f1d7e813241ce",
           "identity": "typed-value-tree; object identity is not represented"
         },
         "root": [
@@ -806,9 +806,9 @@
         "schema": "plurimath.ruby-values/1",
         "producer": {
           "implementation": "plurimath-ruby",
-          "source_commit": "0a1df68a5903d43da13b1e1ef85b6c0523feb1b4",
-          "runtime": "ruby 4.0.1 (2026-01-13 revision e04267a14b) +PRISM [x86_64-linux]",
-          "codec_sha256": "c5d979444fc03bdb11ad15f614ac4176d4d74bd3c13d350f7bfb14b5d7ab963a",
+          "source_commit": "14daaffd675cd8339a40deb0082ae63ed20ffb0e",
+          "runtime": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
+          "codec_sha256": "e8beeb416dc646f57eed402168a46962ff425e8e5d0a6d11675f1d7e813241ce",
           "identity": "typed-value-tree; object identity is not represented"
         },
         "root": [
@@ -941,9 +941,9 @@
         "schema": "plurimath.ruby-values/1",
         "producer": {
           "implementation": "plurimath-ruby",
-          "source_commit": "0a1df68a5903d43da13b1e1ef85b6c0523feb1b4",
-          "runtime": "ruby 4.0.1 (2026-01-13 revision e04267a14b) +PRISM [x86_64-linux]",
-          "codec_sha256": "c5d979444fc03bdb11ad15f614ac4176d4d74bd3c13d350f7bfb14b5d7ab963a",
+          "source_commit": "14daaffd675cd8339a40deb0082ae63ed20ffb0e",
+          "runtime": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
+          "codec_sha256": "e8beeb416dc646f57eed402168a46962ff425e8e5d0a6d11675f1d7e813241ce",
           "identity": "typed-value-tree; object identity is not represented"
         },
         "root": [
@@ -1076,9 +1076,9 @@
         "schema": "plurimath.ruby-values/1",
         "producer": {
           "implementation": "plurimath-ruby",
-          "source_commit": "0a1df68a5903d43da13b1e1ef85b6c0523feb1b4",
-          "runtime": "ruby 4.0.1 (2026-01-13 revision e04267a14b) +PRISM [x86_64-linux]",
-          "codec_sha256": "c5d979444fc03bdb11ad15f614ac4176d4d74bd3c13d350f7bfb14b5d7ab963a",
+          "source_commit": "14daaffd675cd8339a40deb0082ae63ed20ffb0e",
+          "runtime": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
+          "codec_sha256": "e8beeb416dc646f57eed402168a46962ff425e8e5d0a6d11675f1d7e813241ce",
           "identity": "typed-value-tree; object identity is not represented"
         },
         "root": [
@@ -1163,7 +1163,7 @@
           "output": "-1,234"
         },
         "mathml": {
-          "output": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mstyle displaystyle=\"true\">\n    <mn>-1,234</mn>\n  </mstyle>\n</math>\n"
+          "output": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" displaystyle=\"true\">\n  <mn>-1,234</mn>\n</math>\n"
         },
         "omml": {
           "output": "<m:oMathPara xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mo=\"http://schemas.microsoft.com/office/mac/office/2008/main\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\">\n  <m:oMath>\n    <m:r>\n      <m:t>-1,234</m:t>\n    </m:r>\n  </m:oMath>\n</m:oMathPara>\n"
@@ -1176,9 +1176,9 @@
         "schema": "plurimath.ruby-values/1",
         "producer": {
           "implementation": "plurimath-ruby",
-          "source_commit": "0a1df68a5903d43da13b1e1ef85b6c0523feb1b4",
-          "runtime": "ruby 4.0.1 (2026-01-13 revision e04267a14b) +PRISM [x86_64-linux]",
-          "codec_sha256": "c5d979444fc03bdb11ad15f614ac4176d4d74bd3c13d350f7bfb14b5d7ab963a",
+          "source_commit": "14daaffd675cd8339a40deb0082ae63ed20ffb0e",
+          "runtime": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
+          "codec_sha256": "e8beeb416dc646f57eed402168a46962ff425e8e5d0a6d11675f1d7e813241ce",
           "identity": "typed-value-tree; object identity is not represented"
         },
         "root": [
@@ -1263,7 +1263,7 @@
           "output": "9,007,199,254,740,993"
         },
         "mathml": {
-          "output": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mstyle displaystyle=\"true\">\n    <mn>9,007,199,254,740,993</mn>\n  </mstyle>\n</math>\n"
+          "output": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" displaystyle=\"true\">\n  <mn>9,007,199,254,740,993</mn>\n</math>\n"
         },
         "omml": {
           "output": "<m:oMathPara xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mo=\"http://schemas.microsoft.com/office/mac/office/2008/main\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\">\n  <m:oMath>\n    <m:r>\n      <m:t>9,007,199,254,740,993</m:t>\n    </m:r>\n  </m:oMath>\n</m:oMathPara>\n"
@@ -1271,7 +1271,7 @@
       }
     }
   ],
-  "source_head": "0a1df68a5903d43da13b1e1ef85b6c0523feb1b4",
-  "runtime": "ruby 4.0.1 (2026-01-13 revision e04267a14b) +PRISM [x86_64-linux]",
+  "source_head": "14daaffd675cd8339a40deb0082ae63ed20ffb0e",
+  "runtime": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
   "mutations": 0
 }
