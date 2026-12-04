@@ -1,9 +1,9 @@
 {
-  "native_source_commit": "1a22131635d2480c5ef164b72b29d2be34f2d7da",
-  "native_source_tree": "f9c51a84a7856bbcdfa502cc505c6d6b9bfa121c",
+  "native_source_commit": "963b74b20d57063d120e83ac2723244de0437e7c",
+  "native_source_tree": "715041f7bb1eed621c575e6b623ad89d1273caaa",
   "repository": "https://github.com/plurimath/plurimath-rs",
-  "cargo_lock_sha256": "96ff1469147cca8ba47d374511ffec1f508ca4a109fd3c2be348cbc201c7948f",
-  "source_status": "Integrated public plurimath-rs 1a22131 (fc92390 plus the UnitsML sr/rad prefix, multi-unit and '/' XML fixes, on parsanol 1.5.9 from crates.io as the single SDK). R's final source seal for this commit is pending; full_facade_complete stays false until it is sealed.",
+  "cargo_lock_sha256": "56ef665f6fbc1c029e016c9e5cec2498ea401397f47858d45a3f7d78bd4355ff",
+  "source_status": "Integrated public plurimath-rs 963b74b (1a22131 plus the facade's number formatter authority profiles, hanging-digit grouping and CLDR grouping config — plurimath#664 — and the evaluator work through plurimath-rs#50). R's final source seal for this commit is pending; full_facade_complete stays false until it is sealed.",
   "component": "numeric",
   "manifest": "plurimath-numeric/Cargo.toml",
   "features": [

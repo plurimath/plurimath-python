@@ -1,13 +1,13 @@
 {
   "schema": "plurimath.python-public-native-build/1",
   "rust_toolchain": "1.95.0",
-  "source_status": "Integrated public plurimath-rs 1a22131 (fc92390 plus the UnitsML sr/rad prefix, multi-unit and '/' XML fixes, on parsanol 1.5.9 from crates.io as the single SDK). R's final source seal for this commit is pending; full_facade_complete stays false until it is sealed.",
+  "source_status": "Integrated public plurimath-rs 963b74b (1a22131 plus the facade's number formatter authority profiles, hanging-digit grouping and CLDR grouping config — plurimath#664 — and the evaluator work through plurimath-rs#50). R's final source seal for this commit is pending; full_facade_complete stays false until it is sealed.",
   "sources": [
     {
       "id": "plurimath_rs",
       "repository": "https://github.com/plurimath/plurimath-rs",
-      "revision": "1a22131635d2480c5ef164b72b29d2be34f2d7da",
-      "tree": "f9c51a84a7856bbcdfa502cc505c6d6b9bfa121c",
+      "revision": "963b74b20d57063d120e83ac2723244de0437e7c",
+      "tree": "715041f7bb1eed621c575e6b623ad89d1273caaa",
       "path": "sources/plurimath-rs"
     }
   ],
@@ -16,29 +16,33 @@
       "source": "plurimath_rs",
       "manifest_path": "plurimath-numeric/Cargo.toml",
       "lock_path": "Cargo.lock",
-      "cargo_lock_sha256": "96ff1469147cca8ba47d374511ffec1f508ca4a109fd3c2be348cbc201c7948f",
+      "cargo_lock_sha256": "56ef665f6fbc1c029e016c9e5cec2498ea401397f47858d45a3f7d78bd4355ff",
       "features": [
         "quantity"
       ],
       "receipt_template": "ci/native-receipts/numeric.json",
-      "receipt_template_sha256": "20c71014c587aadf8eae9e1cd53d224959882df87b78f75a5e535f351f3780d2"
+      "receipt_template_sha256": "72d40db54966d36f530c193f3782cc9cb1d7795cd8e7a227d05dbf2054ad6492"
     },
     "facade": {
       "source": "plurimath_rs",
       "manifest_path": "plurimath-facade/Cargo.toml",
       "lock_path": "Cargo.lock",
-      "cargo_lock_sha256": "96ff1469147cca8ba47d374511ffec1f508ca4a109fd3c2be348cbc201c7948f",
+      "cargo_lock_sha256": "56ef665f6fbc1c029e016c9e5cec2498ea401397f47858d45a3f7d78bd4355ff",
       "features": [],
       "receipt_template": "ci/native-receipts/facade.json",
-      "receipt_template_sha256": "5027888a10b1d29f0b0272fa921e6c77342cfe588fa6ccf49f475900690296f8"
+      "receipt_template_sha256": "0dc831af47eb5143eb0d2ef3abe7b2b9498cf9128a98f1c7aa5ec37991d3ca09"
     }
   },
   "allowed_git_sources": [
     "git+https://github.com/lutaml/lutaml-rs?rev=945e6ada11f52f77b959a5df1f05fdbd23092939#945e6ada11f52f77b959a5df1f05fdbd23092939",
-    "git+https://github.com/lutaml/moxml-rs?rev=e49cdfc97df78bc681c804947e122399f09c50ae#e49cdfc97df78bc681c804947e122399f09c50ae",
+    "git+https://github.com/lutaml/moxml-rs?rev=4e9c1b2869f95b3c5174d52a84ab8c172e78ceb5#4e9c1b2869f95b3c5174d52a84ab8c172e78ceb5",
+    "git+https://github.com/lutaml/moxml-rs?rev=c55a7ecf60764d75a7a0ef54f0e483ec40df4b73#c55a7ecf60764d75a7a0ef54f0e483ec40df4b73",
     "git+https://github.com/plurimath/amath-rs?rev=ae9de7e482f7db12efedec4d7ff107fefc88d987#ae9de7e482f7db12efedec4d7ff107fefc88d987",
     "git+https://github.com/plurimath/latexmath-rs?rev=a02d96606dd215fed30762209bdae7d8bae4e2c4#a02d96606dd215fed30762209bdae7d8bae4e2c4",
+    "git+https://github.com/plurimath/mml-rs?rev=890b13ae4d486d67d5d56a8502bbb4502540aed0#890b13ae4d486d67d5d56a8502bbb4502540aed0",
+    "git+https://github.com/plurimath/omml-rs?rev=fb475290b6657d4a53fbf9dbf86f19902c744035#fb475290b6657d4a53fbf9dbf86f19902c744035",
     "git+https://github.com/plurimath/umath-rs?rev=72969db0e4b056e6a35301bd0d11d728d683cb4c#72969db0e4b056e6a35301bd0d11d728d683cb4c",
+    "git+https://github.com/suleman-uzair/lutaml-rs?rev=02340c77d8034826f285927520eda83cb89d4955#02340c77d8034826f285927520eda83cb89d4955",
     "git+https://github.com/unitsml/asciiunits-rs?rev=5d917151d5ef6964015af696e3d69ca4ceea0f1a#5d917151d5ef6964015af696e3d69ca4ceea0f1a",
     "git+https://github.com/unitsml/unitsdb-rs?rev=969a131b8992930a6ff6f869291f1f0d7cb68d33#969a131b8992930a6ff6f869291f1f0d7cb68d33",
     "git+https://github.com/unitsml/unitsml-rs?rev=cdfbcc3087f271d8723b3c3d1e4764860601e570#cdfbcc3087f271d8723b3c3d1e4764860601e570"
