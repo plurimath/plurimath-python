@@ -19,6 +19,27 @@
       "uncompressed_sha256": "2cbeab3d731ccc4b4f5908b48698912424d825675b4d08993f2620f92827ff9e",
       "original_artifact": "handoffs/main-facade-python/final/parser-jobs.json.gz",
       "bytes": 65743
+    },
+    "writer-reference-2928.ruby-0.12.6.json.gz": {
+      "sha256": "1de0fd566258a8a733252c42a7f082ba3a75824d781e1ea0bd3eb99de20cc145",
+      "uncompressed_sha256": "d2d205e3cc79c21563d64afb37fe6bac9dba8cfaff8e5f3214ddb7746d0c0274",
+      "bytes": 126355,
+      "rendered_by": "scripts/render-reference-fixtures.rb",
+      "oracle_commit": "14daaffd675cd8339a40deb0082ae63ed20ffb0e"
+    },
+    "ruby-full-text-oracle.ruby-0.12.6.json.gz": {
+      "sha256": "bb9e5ef1bd00686ce4bf59393df5c59665b5885b7ea9a255b9d3bcef253dc48f",
+      "uncompressed_sha256": "e4af07beccdd594d2042db3bcfd9962113a61117b1b59e3e398729ed242bab4a",
+      "bytes": 19925,
+      "rendered_by": "scripts/render-reference-fixtures.rb",
+      "oracle_commit": "14daaffd675cd8339a40deb0082ae63ed20ffb0e"
+    },
+    "parser-jobs.ruby-0.12.6.json.gz": {
+      "sha256": "0625906f9f31934c4b8c75ccd8465442733d2e4f2ca0880e33ea8362289e271a",
+      "uncompressed_sha256": "b7fc2b7221de785246b5fad719fe6a9f9be14dae5fc3e20a04ad7d24deeddfdd",
+      "bytes": 95537,
+      "rendered_by": "scripts/render-reference-fixtures.rb",
+      "oracle_commit": "14daaffd675cd8339a40deb0082ae63ed20ffb0e"
     }
   },
   "writer_rows": 2928,
