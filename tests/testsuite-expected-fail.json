@@ -1,9 +1,34 @@
 {
- "testsuite_commit": "9767c37a8d7bb21a0694780ecfcbc4f1fbd9eb39",
- "native_source_commit": "1a22131635d2480c5ef164b72b29d2be34f2d7da",
+ "testsuite_commit": "d27d95696493a8b59aa90808645af3621e86d1bd",
+ "native_source_commit": "c391496bc9864fb962a9e9ab74986e8722ba795f",
  "note": "Rows of the pinned testsuite the native core does not match yet. Remove a row when it passes; the replay fails on listed rows that pass.",
  "rows": {
+  "asciimath/colour.yaml#colour-in-sum@omml": "frozen corpus oracle (2967dcc4) predates plurimath 0.12's OMML color: every run of a colored expression carries w:rPr/w:color (plurimath-rs#57)",
+  "asciimath/colour.yaml#colour-named@omml": "frozen corpus oracle (2967dcc4) predates plurimath 0.12's OMML color: every run of a colored expression carries w:rPr/w:color (plurimath-rs#57)",
+  "asciimath/matrices.yaml#matrix-column@omml": "frozen corpus oracle (2967dcc4) predates plurimath#651: a table's OMML dPr is written in the ECMA-376 sequence, sepChr before endChr, as plurimath 0.12 writes it (plurimath-rs#56)",
+  "asciimath/matrices.yaml#matrix-two-by-two@omml": "frozen corpus oracle (2967dcc4) predates plurimath#651: a table's OMML dPr is written in the ECMA-376 sequence, sepChr before endChr, as plurimath 0.12 writes it (plurimath-rs#56)",
+  "latex/colour.yaml#latex-colour-in-sum@omml": "frozen corpus oracle (2967dcc4) predates plurimath 0.12's OMML color: every run of a colored expression carries w:rPr/w:color (plurimath-rs#57)",
+  "latex/colour.yaml#latex-colour-named@omml": "frozen corpus oracle (2967dcc4) predates plurimath 0.12's OMML color: every run of a colored expression carries w:rPr/w:color (plurimath-rs#57)",
+  "latex/colour.yaml#latex-colour-over-frac@omml": "frozen corpus oracle (2967dcc4) predates plurimath 0.12's OMML color: every run of a colored expression carries w:rPr/w:color (plurimath-rs#57)",
+  "latex/matrices.yaml#latex-matrix-bars@omml": "frozen corpus oracle (2967dcc4) predates plurimath#651: a table's OMML dPr is written in the ECMA-376 sequence, sepChr before endChr, as plurimath 0.12 writes it (plurimath-rs#56)",
+  "latex/matrices.yaml#latex-matrix-braces@omml": "frozen corpus oracle (2967dcc4) predates plurimath#651: a table's OMML dPr is written in the ECMA-376 sequence, sepChr before endChr, as plurimath 0.12 writes it (plurimath-rs#56)",
+  "latex/matrices.yaml#latex-matrix-brackets@omml": "frozen corpus oracle (2967dcc4) predates plurimath#651: a table's OMML dPr is written in the ECMA-376 sequence, sepChr before endChr, as plurimath 0.12 writes it (plurimath-rs#56)",
+  "latex/matrices.yaml#latex-matrix-parens@omml": "frozen corpus oracle (2967dcc4) predates plurimath#651: a table's OMML dPr is written in the ECMA-376 sequence, sepChr before endChr, as plurimath 0.12 writes it (plurimath-rs#56)",
+  "mathml/fences.yaml#mathml-fences-021@latex": "frozen corpus oracle (2967dcc4) predates plurimath 0.12's \\operatorname for lcm and glb (plurimath-rs#55)",
+  "mathml/layout.yaml#mathml-layout-008@omml": "frozen corpus oracle (2967dcc4) predates plurimath 0.12's OMML color: every run of a colored expression carries w:rPr/w:color (plurimath-rs#57)",
+  "mathml/layout.yaml#mathml-layout-009@omml": "frozen corpus oracle (2967dcc4) predates plurimath 0.12's OMML color: every run of a colored expression carries w:rPr/w:color (plurimath-rs#57)",
+  "mathml/over-under.yaml#mathml-over-under-015@omml": "frozen corpus oracle (2967dcc4) predates plurimath 0.12's OMML color: every run of a colored expression carries w:rPr/w:color (plurimath-rs#57)",
   "mathml/partial-render.yaml#mathml-partial-011@html": "native writer refuses a Menclose with no notation (parameter_one null): unported_capability",
-  "mathml/partial-render.yaml#mathml-partial-011@mathml": "native writer refuses a Menclose with no notation (parameter_one null): unported_capability"
+  "mathml/partial-render.yaml#mathml-partial-011@mathml": "native writer refuses a Menclose with no notation (parameter_one null): unported_capability",
+  "mathml/tables.yaml#mathml-tables-004@omml": "frozen corpus oracle (2967dcc4) predates plurimath#651: a table's OMML dPr is written in the ECMA-376 sequence, sepChr before endChr, as plurimath 0.12 writes it (plurimath-rs#56)",
+  "mathml/text.yaml#mathml-text-008@omml": "frozen corpus oracle (2967dcc4) predates plurimath 0.12's OMML color: every run of a colored expression carries w:rPr/w:color (plurimath-rs#57)",
+  "omml/equation-arrays.yaml#omml-equation-arrays-002@omml": "frozen corpus oracle (2967dcc4) predates plurimath#651: a table's OMML dPr is written in the ECMA-376 sequence, sepChr before endChr, as plurimath 0.12 writes it (plurimath-rs#56)",
+  "omml/equation-arrays.yaml#omml-equation-arrays-003@omml": "frozen corpus oracle (2967dcc4) predates plurimath#651: a table's OMML dPr is written in the ECMA-376 sequence, sepChr before endChr, as plurimath 0.12 writes it (plurimath-rs#56)",
+  "omml/equation-arrays.yaml#omml-equation-arrays-004@omml": "frozen corpus oracle (2967dcc4) predates plurimath#651: a table's OMML dPr is written in the ECMA-376 sequence, sepChr before endChr, as plurimath 0.12 writes it (plurimath-rs#56)",
+  "omml/equation-arrays.yaml#omml-equation-arrays-007@omml": "frozen corpus oracle (2967dcc4) predates plurimath#651: a table's OMML dPr is written in the ECMA-376 sequence, sepChr before endChr, as plurimath 0.12 writes it (plurimath-rs#56)",
+  "omml/matrices.yaml#omml-matrices-012@omml": "frozen corpus oracle (2967dcc4) predates plurimath#651: a table's OMML dPr is written in the ECMA-376 sequence, sepChr before endChr, as plurimath 0.12 writes it (plurimath-rs#56)",
+  "omml/matrices.yaml#omml-matrices-013@omml": "frozen corpus oracle (2967dcc4) predates plurimath#651: a table's OMML dPr is written in the ECMA-376 sequence, sepChr before endChr, as plurimath 0.12 writes it (plurimath-rs#56)",
+  "omml/matrices.yaml#omml-matrices-014@omml": "frozen corpus oracle (2967dcc4) predates plurimath#651: a table's OMML dPr is written in the ECMA-376 sequence, sepChr before endChr, as plurimath 0.12 writes it (plurimath-rs#56)",
+  "omml/matrices.yaml#omml-matrices-016@omml": "frozen corpus oracle (2967dcc4) predates plurimath#651: a table's OMML dPr is written in the ECMA-376 sequence, sepChr before endChr, as plurimath 0.12 writes it (plurimath-rs#56)"
  }
 }
