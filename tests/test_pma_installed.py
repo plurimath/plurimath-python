@@ -36,7 +36,7 @@ class InstalledPMA(unittest.TestCase):
             with self.assertRaises(plurimath.FacadeError) as caught:
                 self.kernel.parse("ustd(1.230, 0.004)", "pma", **options)
             self.assertEqual(caught.exception.code, "PARSE_OPTION_ERROR")
-        self.assertEqual(self.kernel.parse("ustd(1.230, 0.004)", "pma").to_asciimath(), "ustd(1.230, 0.004)")
+        self.assertEqual(self.kernel.parse("ustd(1.230, 0.004)", "pma").to_asciimath(), '"ustd(1.230, 0.004)"')
 
 
 if __name__ == "__main__":
