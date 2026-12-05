@@ -1,9 +1,10 @@
 {
  "repository": "plurimath/plurimath-testsuite",
- "commit": "d27d95696493a8b59aa90808645af3621e86d1bd",
+ "commit": "df529c71b01afb7e09967e2d80d5d04ca789bcf2",
  "facade_profiles": [
-  "writer-fidelity-v1",
-  "writer-delimiter-order-v1"
+  "writer-fidelity-v2",
+  "writer-delimiter-order-v1",
+  "writer-omml-conformance-v1"
  ],
  "source": "the submodules/plurimath-testsuite commit of plurimath/plurimath main",
  "provenance_sha256": "610caf4c5cc772b0b4b81325f20b990d82d3c8d022727d7cdfc5bbf3451cee2f"

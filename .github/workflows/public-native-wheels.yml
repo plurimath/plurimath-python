@@ -105,7 +105,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: plurimath/plurimath-testsuite
-          ref: d27d95696493a8b59aa90808645af3621e86d1bd
+          ref: df529c71b01afb7e09967e2d80d5d04ca789bcf2
           path: .testsuite
       - uses: actions/setup-python@v5
         with:

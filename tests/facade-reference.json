@@ -1,6 +1,6 @@
 {
   "schema": "plurimath-native-facade-source-reference/1",
-  "source_ruby": "14daaffd675cd8339a40deb0082ae63ed20ffb0e",
+  "source_ruby": "5a3108b38d828555d9f21811f8865a0a7b35b502",
   "ruby": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
   "xml_engine": "Plurimath::XmlEngine::OxEngine",
   "rows": [
