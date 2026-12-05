@@ -1,13 +1,13 @@
 {
   "schema": "plurimath.python-public-native-build/1",
   "rust_toolchain": "1.95.0",
-  "source_status": "Integrated public plurimath-rs c391496 (963b74b plus the plurimath 0.12 writer parity of plurimath-rs#54–#57: the quoted AsciiMath uncertainty call, operatorname for lcm and glb, a table's OMML delimiter order, OMML color run properties). R's final source seal for this commit is pending; full_facade_complete stays false until it is sealed.",
+  "source_status": "Integrated public plurimath-rs 446fdb7 (c391496 plus the enclosure refusals of plurimath 0.12 — plurimath-rs#58: every AsciiMath enclosure and every LaTeX one but a box is refused, and a menclose with no notation is an empty notation attribute). R's final source seal for this commit is pending; full_facade_complete stays false until it is sealed.",
   "sources": [
     {
       "id": "plurimath_rs",
       "repository": "https://github.com/plurimath/plurimath-rs",
-      "revision": "c391496bc9864fb962a9e9ab74986e8722ba795f",
-      "tree": "c174ac088d5505c377a85bb35da3462c246f0272",
+      "revision": "446fdb741b42e4b8b1e0ac36f086ebdb9ca60c64",
+      "tree": "8b5335f1f82b6848e28840427bd6e7b628b7cf2f",
       "path": "sources/plurimath-rs"
     }
   ],
@@ -21,7 +21,7 @@
         "quantity"
       ],
       "receipt_template": "ci/native-receipts/numeric.json",
-      "receipt_template_sha256": "b2914f72a8e0d0fa6ba2c64aa211e677ee7cb06fd18fa4a1d85460b55cc1fca0"
+      "receipt_template_sha256": "e532e586c8bb776a1cf4297d0e994389d8367ec214ab707df5c1686e5250956e"
     },
     "facade": {
       "source": "plurimath_rs",
@@ -30,7 +30,7 @@
       "cargo_lock_sha256": "56ef665f6fbc1c029e016c9e5cec2498ea401397f47858d45a3f7d78bd4355ff",
       "features": [],
       "receipt_template": "ci/native-receipts/facade.json",
-      "receipt_template_sha256": "92dcb1d96c0bb37bc7b736431473908586151f5e820a1220099ca9a186e9feae"
+      "receipt_template_sha256": "478e857924d722ecb60c86d1c3025fe56fb36bd969be85e78892ebe93faeadd7"
     }
   },
   "allowed_git_sources": [

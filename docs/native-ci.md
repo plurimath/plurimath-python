@@ -78,9 +78,13 @@ process, network and library-load events are refused.
 
 ## Current pin
 
-`ci/native-build.json` pins public plurimath-rs c391496, which integrates the
-plurimath 0.12 writer parity (plurimath-rs#54–#57: the quoted AsciiMath uncertainty call,
-operatorname for lcm and glb, a table's OMML delimiter order, OMML color run properties) on top
-of the text follow-up. Its final source seal is still pending on the Rust side, so the
-receipts keep `full_facade_complete` false. Readiness and merge need passing
-installed Linux and Windows evidence on this exact source and branch head.
+`ci/native-build.json` pins public plurimath-rs 446fdb7: c391496 — the plurimath
+0.12 writer parity of plurimath-rs#54–#57 (the quoted AsciiMath uncertainty
+call, operatorname for lcm and glb, a table's OMML delimiter order, OMML color
+run properties) — plus the enclosure refusals of plurimath-rs#58 (every
+AsciiMath enclosure and every LaTeX one but a box is refused; a menclose with no
+notation is an empty notation attribute), on top of the text follow-up. Its final
+source seal is still pending on the Rust side, so the receipts keep
+`full_facade_complete` false. Readiness and merge need passing installed Linux
+and Windows evidence on this exact source and branch head.
+
