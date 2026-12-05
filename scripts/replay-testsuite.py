@@ -7,6 +7,12 @@ match yet are listed by id, with a reason, in tests/testsuite-expected-fail.json
 The run fails on any unlisted mismatch and on any listed row that now matches,
 so the list can only shrink.
 
+The facade successor profiles the pin names are selected the way the Ruby
+gem's specs select them (plurimath-testsuite docs/facade-successors.adoc): a
+successor replaces only the named target expectation of one frozen corpus row,
+under a new ID, and is reported under that ID. The frozen payloads are never
+changed, and a profile is never selected implicitly.
+
 Usage:
   python scripts/replay-testsuite.py CORPUS_CHECKOUT [--pin FILE]
       [--expected-fail FILE] [--report FILE] [--write-expected-fail REASON]
@@ -19,32 +25,35 @@ import re
 import subprocess
 import sys
 
-import yaml
-
-import plurimath
-from plurimath.facade import FacadeError
-
 HERE = Path(__file__).resolve().parent.parent
+PROFILE_NAME = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*-v[1-9][0-9]*\Z")
 
 
-class CorpusLoader(yaml.SafeLoader):
-    """SafeLoader that resolves floats the way Ruby's Psych does.
+def corpus_loader():
+    """A SafeLoader that resolves floats the way Ruby's Psych does.
 
     PyYAML follows YAML 1.1 and reads `1.123_456_789` as a float. Psych, which
     wrote and reads the corpus, allows no underscore after the point, so that
-    scalar is the string a writer produced.
+    scalar is the string a writer produced. Built on first use: the successor
+    selection above is importable where PyYAML is not installed.
     """
+    import yaml  # noqa: E402
 
+    if "loader" not in corpus_loader.__dict__:
+        class Loader(yaml.SafeLoader):
+            pass
 
-CorpusLoader.yaml_implicit_resolvers = {
-    key: [(tag, regexp) for tag, regexp in resolvers if tag != "tag:yaml.org,2002:float"]
-    for key, resolvers in yaml.SafeLoader.yaml_implicit_resolvers.items()
-}
-CorpusLoader.add_implicit_resolver(
-    "tag:yaml.org,2002:float",
-    re.compile(r"^(?:[-+]?(?:[0-9][0-9_]*)?\.[0-9]*(?:[eE][-+][0-9]+)?"
-               r"|[-+]?\.(?:inf|Inf|INF)|\.(?:nan|NaN|NAN))$"),
-    list("-+0123456789."))
+        Loader.yaml_implicit_resolvers = {
+            key: [(tag, regexp) for tag, regexp in resolvers if tag != "tag:yaml.org,2002:float"]
+            for key, resolvers in yaml.SafeLoader.yaml_implicit_resolvers.items()
+        }
+        Loader.add_implicit_resolver(
+            "tag:yaml.org,2002:float",
+            re.compile(r"^(?:[-+]?(?:[0-9][0-9_]*)?\.[0-9]*(?:[eE][-+][0-9]+)?"
+                       r"|[-+]?\.(?:inf|Inf|INF)|\.(?:nan|NaN|NAN))$"),
+            list("-+0123456789."))
+        corpus_loader.loader = Loader
+    return corpus_loader.loader
 TARGETS = ("asciimath", "latex", "mathml", "unicodemath", "omml", "html")
 
 
@@ -66,6 +75,77 @@ def check_pin(checkout, pin):
         sys.exit(f"corpus/provenance.yaml sha256 {digest} does not match the pin")
 
 
+class SuccessorError(Exception):
+    """A facade successor profile the testsuite's own loader would refuse."""
+
+
+def load_profiles(corpus, names):
+    """The corpus successors of the named facade profiles, by payload path.
+
+    The checks are those of the testsuite's FacadeSuccessors.load that a corpus
+    replay can make: the profile names its file, IDs and sources are unique,
+    and a successor ID is its source ID and the profile. The source checksum
+    and the frozen row are checked when the payload is read.
+    """
+    by_path = {}
+    for name in names:
+        if not PROFILE_NAME.fullmatch(name):
+            raise SuccessorError(f"invalid facade profile {name}")
+        data = json.loads((corpus / "contracts" / "facade" / f"{name}.json").read_bytes())
+        if data["schema"] != "plurimath-facade/successors/1" or data["profile"] != name:
+            raise SuccessorError(f"facade profile differs from filename: {name}")
+        cases = data["cases"]
+        ids = [case["id"] for case in cases]
+        sources = [(case["source"]["path"], case["source"]["id"]) for case in cases]
+        if len(set(ids)) != len(ids) or len(set(sources)) != len(sources):
+            raise SuccessorError("duplicate facade successor or source")
+        for case in cases:
+            source = case["source"]
+            if case["id"] != f"{source['id']}-{name}":
+                raise SuccessorError("successor ID must name its source and profile")
+            if "expected" in case:
+                if not source["path"].startswith("corpus/"):
+                    raise SuccessorError("output successor must reference a corpus row")
+                by_path.setdefault(source["path"], []).append(case)
+    return by_path
+
+
+def successors_for(raw, cases, entries):
+    """The successors of one payload, keyed by frozen row ID.
+
+    The payload's bytes must hash to what each successor recorded, and the
+    frozen row must exist exactly once — a changed source is an error, never a
+    silent re-expectation.
+    """
+    found = {}
+    for entry in entries:
+        source = entry["source"]
+        if sha256(raw).hexdigest() != source["sha256"]:
+            raise SuccessorError(f"source checksum differs: {source['path']}")
+        if sum(1 for case in cases if case["id"] == source["id"]) != 1:
+            raise SuccessorError("expected exactly one frozen source row")
+        found[source["id"]] = entry
+    return found
+
+
+def apply_successor(case, entry):
+    """One successor: a new ID, and only the named target expectations replaced.
+
+    An output may become a refusal; a refusal never becomes an output, and a
+    successor that does not change the expectation is an error.
+    """
+    expected = dict(case["expected"])
+    for target, value in entry["expected"].items():
+        previous = expected[target]
+        to_refusal = isinstance(previous, str) and isinstance(value, dict) and "error" in value
+        if isinstance(previous, str) != isinstance(value, str) and not to_refusal:
+            raise SuccessorError("successor cannot change an outcome's representation")
+        if previous == value:
+            raise SuccessorError("successor must change the named expectation")
+        expected[target] = value
+    return {**case, "id": entry["id"], "expected": expected}
+
+
 def write_options(call):
     if not call:
         return {}
@@ -81,6 +161,11 @@ def write_options(call):
 
 
 def outcome(fn):
+    # The installed package is needed from here on; the successor selection
+    # above it is importable without one.
+    import plurimath  # noqa: E402  (the package is imported where it is used)
+    from plurimath.facade import FacadeError  # noqa: E402
+
     try:
         return ("output", fn())
     except FacadeError as error:
@@ -89,14 +174,22 @@ def outcome(fn):
         return ("crash", f"{type(error).__name__}: {error}")
 
 
-def replay(corpus):
+def replay(corpus, successors):
     """Yield (row_id, ok, detail) for every target of every case."""
+    import plurimath  # noqa: E402
+    import yaml  # noqa: E402
+
+    loader = corpus_loader()
     for path in sorted((corpus / "corpus").glob("*/*.yaml")):
-        payload = yaml.load(path.read_bytes(), Loader=CorpusLoader)
+        raw = path.read_bytes()
+        payload = yaml.load(raw, Loader=loader)
         rel = path.relative_to(corpus / "corpus").as_posix()
         rejection = payload["schema"] == "plurimath-corpus/rejections/1"
         targets = payload.get("targets", [])
-        for case in payload["cases"]:
+        selected = successors_for(raw, payload["cases"], successors.get(f"corpus/{rel}", []))
+        for frozen in payload["cases"]:
+            entry = selected.get(frozen["id"])
+            case = apply_successor(frozen, entry) if entry else frozen
             base = f"{rel}#{case['id']}"
             parsed = outcome(lambda: plurimath.parse(case["input"], case["input_format"]))
             if rejection:
@@ -132,7 +225,11 @@ def main():
 
     pin = json.loads(args.pin.read_bytes())
     check_pin(args.corpus, pin)
-    rows = list(replay(args.corpus))
+    try:
+        successors = load_profiles(args.corpus, pin.get("facade_profiles", []))
+        rows = list(replay(args.corpus, successors))
+    except SuccessorError as error:
+        sys.exit(f"facade successor profile: {error}")
     failed = {row_id: detail for row_id, ok, detail in rows if not ok}
 
     if args.write_expected_fail:
