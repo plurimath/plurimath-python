@@ -1,5 +1,5 @@
 {
-  "source": "5a3108b38d828555d9f21811f8865a0a7b35b502",
+  "source": "d728b70506d4566e5ddfd67bf5e17ed208482646",
   "ruby": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
   "xml_engine": "Plurimath::XmlEngine::OxEngine",
   "rows": [

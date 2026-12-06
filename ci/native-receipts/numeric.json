@@ -1,9 +1,9 @@
 {
-  "native_source_commit": "cfe669d15dde7c8be79e988c45e179af07e5011c",
-  "native_source_tree": "2d4b9ceadfbf2dc7cf45b9832bc735309ee3bcf6",
+  "native_source_commit": "267bbd4bbc083c5caa8ac7022a7cd3be7dbc6b0d",
+  "native_source_tree": "17521d4b8152ff882ae7f25991eef78d4e18e902",
   "repository": "https://github.com/plurimath/plurimath-rs",
   "cargo_lock_sha256": "56ef665f6fbc1c029e016c9e5cec2498ea401397f47858d45a3f7d78bd4355ff",
-  "source_status": "Integrated public plurimath-rs cfe669d (c391496 plus the enclosure refusals of plurimath 0.12 (plurimath-rs#58) and the OMML conformance writers of 0.12.7 (plurimath-rs#59: CT_DPr and ctrlPr, groupChrPr, sPre order, ST_OnOff values, text runs)). R's final source seal for this commit is pending; full_facade_complete stays false until it is sealed.",
+  "source_status": "Integrated public plurimath-rs 267bbd4 (c391496 plus the enclosure refusals of plurimath 0.12 (plurimath-rs#58), the OMML conformance writers of 0.12.7 (plurimath-rs#59: CT_DPr and ctrlPr, groupChrPr, sPre order, ST_OnOff values, text runs) and the escaped LaTeX left curly brace of 0.12.8 (plurimath-rs#60: Paren::Lcurly, as the right one is Paren::Rcurly)). R's final source seal for this commit is pending; full_facade_complete stays false until it is sealed.",
   "component": "numeric",
   "manifest": "plurimath-numeric/Cargo.toml",
   "features": [
