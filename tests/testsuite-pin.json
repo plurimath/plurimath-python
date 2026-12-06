@@ -1,6 +1,6 @@
 {
  "repository": "plurimath/plurimath-testsuite",
- "commit": "6372368cdae68280b3d7a35ab77163049de30b90",
+ "commit": "650acf81096b0d920655c5ed4b0aae529ce4bb15",
  "facade_profiles": [
   "writer-fidelity-v2",
   "writer-delimiter-order-v1",
