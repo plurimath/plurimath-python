@@ -1,6 +1,6 @@
 {
   "profile": "currentRuby-formatter-contexts51/1",
-  "ruby_head": "d728b70506d4566e5ddfd67bf5e17ed208482646",
+  "ruby_head": "c576a88c0904d72a6f2520ab0b19ceb744b5ae8c",
   "ruby": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
   "source_sha256": "66416d49b54dbba6a907db327f3e8b49e8c30ce3ff61a35b493d2b7dedbf9f98",
   "normalization": "none",
@@ -2000,22 +2000,22 @@
       },
       "writers": {
         "asciimath": {
-          "output": "sum_(i = +1 x 10^0)^(+2.55 x 10^+2) i"
+          "output": "sum_(i = +1 x 10^+0)^(+2.55 x 10^+2) i"
         },
         "latex": {
-          "output": "\\sum_{i = +1 x 10^0}^{+2.55 x 10^+2} i"
+          "output": "\\sum_{i = +1 x 10^+0}^{+2.55 x 10^+2} i"
         },
         "html": {
-          "output": "<i>&sum;</i><sub>i = +1 x 10^0</sub><sup>+2.55 x 10^+2</sup>"
+          "output": "<i>&sum;</i><sub>i = +1 x 10^+0</sub><sup>+2.55 x 10^+2</sup>"
         },
         "unicodemath": {
-          "output": "∑_(i = +1 x 10^0)^(+2.55 x 10^+2)▒〖i〗"
+          "output": "∑_(i = +1 x 10^+0)^(+2.55 x 10^+2)▒〖i〗"
         },
         "mathml": {
-          "output": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" displaystyle=\"true\">\n  <mrow>\n    <munderover>\n      <mo>&#x2211;</mo>\n      <mrow>\n        <mi>i</mi>\n        <mo>=</mo>\n        <mrow>\n          <mn>+1</mn>\n          <mo>x</mo>\n          <msup>\n            <mn>10</mn>\n            <mn>0</mn>\n          </msup>\n        </mrow>\n      </mrow>\n      <mrow>\n        <mn>+2.55</mn>\n        <mo>x</mo>\n        <msup>\n          <mn>10</mn>\n          <mn>+2</mn>\n        </msup>\n      </mrow>\n    </munderover>\n    <mi>i</mi>\n  </mrow>\n</math>\n"
+          "output": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" displaystyle=\"true\">\n  <mrow>\n    <munderover>\n      <mo>&#x2211;</mo>\n      <mrow>\n        <mi>i</mi>\n        <mo>=</mo>\n        <mrow>\n          <mn>+1</mn>\n          <mo>x</mo>\n          <msup>\n            <mn>10</mn>\n            <mn>+0</mn>\n          </msup>\n        </mrow>\n      </mrow>\n      <mrow>\n        <mn>+2.55</mn>\n        <mo>x</mo>\n        <msup>\n          <mn>10</mn>\n          <mn>+2</mn>\n        </msup>\n      </mrow>\n    </munderover>\n    <mi>i</mi>\n  </mrow>\n</math>\n"
         },
         "omml": {
-          "output": "<m:oMathPara xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mo=\"http://schemas.microsoft.com/office/mac/office/2008/main\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\">\n  <m:oMath>\n    <m:nary>\n      <m:naryPr>\n        <m:chr m:val=\"∑\"/>\n        <m:limLoc m:val=\"undOvr\"/>\n        <m:subHide m:val=\"off\"/>\n        <m:supHide m:val=\"off\"/>\n      </m:naryPr>\n      <m:sub>\n        <m:r>\n          <m:t>i</m:t>\n        </m:r>\n        <m:r>\n          <m:t>=</m:t>\n        </m:r>\n        <m:r>\n          <m:t>+1 x 10^0</m:t>\n        </m:r>\n      </m:sub>\n      <m:sup>\n        <m:r>\n          <m:t>+2.55 x 10^+2</m:t>\n        </m:r>\n      </m:sup>\n      <m:e>\n        <m:r>\n          <m:t>i</m:t>\n        </m:r>\n      </m:e>\n    </m:nary>\n  </m:oMath>\n</m:oMathPara>\n"
+          "output": "<m:oMathPara xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:mo=\"http://schemas.microsoft.com/office/mac/office/2008/main\" xmlns:mv=\"urn:schemas-microsoft-com:mac:vml\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\">\n  <m:oMath>\n    <m:nary>\n      <m:naryPr>\n        <m:chr m:val=\"∑\"/>\n        <m:limLoc m:val=\"undOvr\"/>\n        <m:subHide m:val=\"off\"/>\n        <m:supHide m:val=\"off\"/>\n      </m:naryPr>\n      <m:sub>\n        <m:r>\n          <m:t>i</m:t>\n        </m:r>\n        <m:r>\n          <m:t>=</m:t>\n        </m:r>\n        <m:r>\n          <m:t>+1 x 10^+0</m:t>\n        </m:r>\n      </m:sub>\n      <m:sup>\n        <m:r>\n          <m:t>+2.55 x 10^+2</m:t>\n        </m:r>\n      </m:sup>\n      <m:e>\n        <m:r>\n          <m:t>i</m:t>\n        </m:r>\n      </m:e>\n    </m:nary>\n  </m:oMath>\n</m:oMathPara>\n"
         }
       },
       "mutated": false

@@ -1,9 +1,9 @@
 {
-  "native_source_commit": "267bbd4bbc083c5caa8ac7022a7cd3be7dbc6b0d",
-  "native_source_tree": "17521d4b8152ff882ae7f25991eef78d4e18e902",
+  "native_source_commit": "8437cd3a9080e2bb10df433cec7e0e8d5dfa8e77",
+  "native_source_tree": "671df1f8e08aefb257cfcf5ea92c5d1e5768f085",
   "repository": "https://github.com/plurimath/plurimath-rs",
   "cargo_lock_sha256": "56ef665f6fbc1c029e016c9e5cec2498ea401397f47858d45a3f7d78bd4355ff",
-  "source_status": "Integrated public plurimath-rs 267bbd4 (c391496 plus the enclosure refusals of plurimath 0.12 (plurimath-rs#58), the OMML conformance writers of 0.12.7 (plurimath-rs#59: CT_DPr and ctrlPr, groupChrPr, sPre order, ST_OnOff values, text runs) and the escaped LaTeX left curly brace of 0.12.8 (plurimath-rs#60: Paren::Lcurly, as the right one is Paren::Rcurly)). R's final source seal for this commit is pending; full_facade_complete stays false until it is sealed.",
+  "source_status": "Integrated public plurimath-rs 8437cd3 (c391496 plus the enclosure refusals of plurimath 0.12 (plurimath-rs#58), the OMML conformance writers of 0.12.7 (plurimath-rs#59: CT_DPr and ctrlPr, groupChrPr, sPre order, ST_OnOff values, text runs), the escaped LaTeX left curly brace of 0.12.8 (plurimath-rs#60: Paren::Lcurly, as the right one is Paren::Rcurly) and the signed zero exponent of 0.12.9 (plurimath-rs#61: exponent_sign plus covers a zero exponent)). R's final source seal for this commit is pending; full_facade_complete stays false until it is sealed.",
   "component": "facade",
   "manifest": "plurimath-facade/Cargo.toml",
   "features": [],

@@ -1,13 +1,13 @@
 {
   "schema": "plurimath.python-public-native-build/1",
   "rust_toolchain": "1.95.0",
-  "source_status": "Integrated public plurimath-rs 267bbd4 (c391496 plus the enclosure refusals of plurimath 0.12 (plurimath-rs#58), the OMML conformance writers of 0.12.7 (plurimath-rs#59: CT_DPr and ctrlPr, groupChrPr, sPre order, ST_OnOff values, text runs) and the escaped LaTeX left curly brace of 0.12.8 (plurimath-rs#60: Paren::Lcurly, as the right one is Paren::Rcurly)). R's final source seal for this commit is pending; full_facade_complete stays false until it is sealed.",
+  "source_status": "Integrated public plurimath-rs 8437cd3 (c391496 plus the enclosure refusals of plurimath 0.12 (plurimath-rs#58), the OMML conformance writers of 0.12.7 (plurimath-rs#59: CT_DPr and ctrlPr, groupChrPr, sPre order, ST_OnOff values, text runs), the escaped LaTeX left curly brace of 0.12.8 (plurimath-rs#60: Paren::Lcurly, as the right one is Paren::Rcurly) and the signed zero exponent of 0.12.9 (plurimath-rs#61: exponent_sign plus covers a zero exponent)). R's final source seal for this commit is pending; full_facade_complete stays false until it is sealed.",
   "sources": [
     {
       "id": "plurimath_rs",
       "repository": "https://github.com/plurimath/plurimath-rs",
-      "revision": "267bbd4bbc083c5caa8ac7022a7cd3be7dbc6b0d",
-      "tree": "17521d4b8152ff882ae7f25991eef78d4e18e902",
+      "revision": "8437cd3a9080e2bb10df433cec7e0e8d5dfa8e77",
+      "tree": "671df1f8e08aefb257cfcf5ea92c5d1e5768f085",
       "path": "sources/plurimath-rs"
     }
   ],
@@ -21,7 +21,7 @@
         "quantity"
       ],
       "receipt_template": "ci/native-receipts/numeric.json",
-      "receipt_template_sha256": "41b8f60e2fa2b738fcf7d58f179eee516855bd53da7c6c5ce414451ebd5df001"
+      "receipt_template_sha256": "16ab371264ce217b0f4544a8017a5adbcb9f79de8b2ff282b1ebdd1b7524f67b"
     },
     "facade": {
       "source": "plurimath_rs",
@@ -30,7 +30,7 @@
       "cargo_lock_sha256": "56ef665f6fbc1c029e016c9e5cec2498ea401397f47858d45a3f7d78bd4355ff",
       "features": [],
       "receipt_template": "ci/native-receipts/facade.json",
-      "receipt_template_sha256": "7ec0f39c8a1cc645c6b705ad19990e84a14c1d340155bdbf50dce13c7a3641bd"
+      "receipt_template_sha256": "cca5838a270e4dee6a7579e69467f2682d9e4eb4404eadb6870d5cd3cb5430c5"
     }
   },
   "allowed_git_sources": [
