@@ -103,6 +103,9 @@ def load_profiles(corpus, names):
             source = case["source"]
             if case["id"] != f"{source['id']}-{name}":
                 raise SuccessorError("successor ID must name its source and profile")
+            # A reader change moves the model with the expectations it explains.
+            if "model" in case and "expected" not in case:
+                raise SuccessorError("a model successor must be an output successor")
             if "expected" in case:
                 if not source["path"].startswith("corpus/"):
                     raise SuccessorError("output successor must reference a corpus row")
@@ -115,15 +118,19 @@ def successors_for(raw, cases, entries):
 
     The payload's bytes must hash to what each successor recorded, and the
     frozen row must exist exactly once — a changed source is an error, never a
-    silent re-expectation.
+    silent re-expectation. A model the successor carries must differ from the
+    frozen row's.
     """
     found = {}
     for entry in entries:
         source = entry["source"]
         if sha256(raw).hexdigest() != source["sha256"]:
             raise SuccessorError(f"source checksum differs: {source['path']}")
-        if sum(1 for case in cases if case["id"] == source["id"]) != 1:
+        frozen = [case for case in cases if case["id"] == source["id"]]
+        if len(frozen) != 1:
             raise SuccessorError("expected exactly one frozen source row")
+        if "model" in entry and entry["model"] == frozen[0].get("model"):
+            raise SuccessorError("successor must change the model")
         found[source["id"]] = entry
     return found
 
@@ -132,7 +139,8 @@ def apply_successor(case, entry):
     """One successor: a new ID, and only the named target expectations replaced.
 
     An output may become a refusal; a refusal never becomes an output, and a
-    successor that does not change the expectation is an error.
+    successor that does not change the expectation is an error. A reader's
+    successor replaces the model too: the tree the writers now answer for.
     """
     expected = dict(case["expected"])
     for target, value in entry["expected"].items():
@@ -143,7 +151,10 @@ def apply_successor(case, entry):
         if previous == value:
             raise SuccessorError("successor must change the named expectation")
         expected[target] = value
-    return {**case, "id": entry["id"], "expected": expected}
+    succeeded = {**case, "id": entry["id"], "expected": expected}
+    if "model" in entry:
+        succeeded["model"] = entry["model"]
+    return succeeded
 
 
 def write_options(call):

@@ -141,6 +141,26 @@ class ReplaySuccessors(unittest.TestCase):
                                         "expected": {"omml": "<new/>"}}])
         self.assertEqual(replay.load_profiles(self.corpus, []), {})
 
+    def test_a_reader_successor_carries_its_model_and_must_change_it(self):
+        frozen = {**PAYLOAD["cases"][0],
+                  "model": {"class": "Math::Symbols::Symbol", "fields": {"value": "\\{"}}}
+        tree = {"class": "Math::Symbols::Paren::Lcurly", "fields": {}}
+        entry = {"id": "boxed-reader-brace-v2", "source": self.source(), "model": tree,
+                 "expected": {"omml": "<new/>"}}
+        raw = self.payload.read_bytes()
+        selected = replay.successors_for(raw, [frozen, PAYLOAD["cases"][1]], [entry])
+        succeeded = replay.apply_successor(frozen, selected["boxed"])
+        self.assertEqual((succeeded["id"], succeeded["model"]), ("boxed-reader-brace-v2", tree))
+        self.assertEqual(frozen["model"]["class"], "Math::Symbols::Symbol")
+        with self.assertRaisesRegex(replay.SuccessorError, "must change the model"):
+            replay.successors_for(raw, [frozen, PAYLOAD["cases"][1]], [{**entry, "model": frozen["model"]}])
+
+    def test_a_model_successor_must_be_an_output_successor(self):
+        self.profile("reader-brace-v2", [{"id": "boxed-reader-brace-v2", "source": self.source(),
+                                          "model": {"class": "Math::Symbols::Paren::Lcurly"}}])
+        with self.assertRaisesRegex(replay.SuccessorError, "a model successor must be an output successor"):
+            replay.load_profiles(self.corpus, ["reader-brace-v2"])
+
 
 if __name__ == "__main__":
     unittest.main()

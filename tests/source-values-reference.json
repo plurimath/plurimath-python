@@ -2,7 +2,7 @@
   "profile": "typed-source-collision-candidate/1",
   "producer": {
     "implementation": "plurimath-ruby",
-    "source_commit": "5a3108b38d828555d9f21811f8865a0a7b35b502",
+    "source_commit": "d728b70506d4566e5ddfd67bf5e17ed208482646",
     "runtime": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
     "codec_sha256": "e8beeb416dc646f57eed402168a46962ff425e8e5d0a6d11675f1d7e813241ce",
     "identity": "typed-value-tree; object identity is not represented"
@@ -38,7 +38,7 @@
         "schema": "plurimath.ruby-values/1",
         "producer": {
           "implementation": "plurimath-ruby",
-          "source_commit": "5a3108b38d828555d9f21811f8865a0a7b35b502",
+          "source_commit": "d728b70506d4566e5ddfd67bf5e17ed208482646",
           "runtime": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
           "codec_sha256": "e8beeb416dc646f57eed402168a46962ff425e8e5d0a6d11675f1d7e813241ce",
           "identity": "typed-value-tree; object identity is not represented"
@@ -154,7 +154,7 @@
         "schema": "plurimath.ruby-values/1",
         "producer": {
           "implementation": "plurimath-ruby",
-          "source_commit": "5a3108b38d828555d9f21811f8865a0a7b35b502",
+          "source_commit": "d728b70506d4566e5ddfd67bf5e17ed208482646",
           "runtime": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
           "codec_sha256": "e8beeb416dc646f57eed402168a46962ff425e8e5d0a6d11675f1d7e813241ce",
           "identity": "typed-value-tree; object identity is not represented"
@@ -270,7 +270,7 @@
         "schema": "plurimath.ruby-values/1",
         "producer": {
           "implementation": "plurimath-ruby",
-          "source_commit": "5a3108b38d828555d9f21811f8865a0a7b35b502",
+          "source_commit": "d728b70506d4566e5ddfd67bf5e17ed208482646",
           "runtime": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
           "codec_sha256": "e8beeb416dc646f57eed402168a46962ff425e8e5d0a6d11675f1d7e813241ce",
           "identity": "typed-value-tree; object identity is not represented"
@@ -389,7 +389,7 @@
         "schema": "plurimath.ruby-values/1",
         "producer": {
           "implementation": "plurimath-ruby",
-          "source_commit": "5a3108b38d828555d9f21811f8865a0a7b35b502",
+          "source_commit": "d728b70506d4566e5ddfd67bf5e17ed208482646",
           "runtime": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
           "codec_sha256": "e8beeb416dc646f57eed402168a46962ff425e8e5d0a6d11675f1d7e813241ce",
           "identity": "typed-value-tree; object identity is not represented"
@@ -508,7 +508,7 @@
         "schema": "plurimath.ruby-values/1",
         "producer": {
           "implementation": "plurimath-ruby",
-          "source_commit": "5a3108b38d828555d9f21811f8865a0a7b35b502",
+          "source_commit": "d728b70506d4566e5ddfd67bf5e17ed208482646",
           "runtime": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
           "codec_sha256": "e8beeb416dc646f57eed402168a46962ff425e8e5d0a6d11675f1d7e813241ce",
           "identity": "typed-value-tree; object identity is not represented"
@@ -627,7 +627,7 @@
         "schema": "plurimath.ruby-values/1",
         "producer": {
           "implementation": "plurimath-ruby",
-          "source_commit": "5a3108b38d828555d9f21811f8865a0a7b35b502",
+          "source_commit": "d728b70506d4566e5ddfd67bf5e17ed208482646",
           "runtime": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
           "codec_sha256": "e8beeb416dc646f57eed402168a46962ff425e8e5d0a6d11675f1d7e813241ce",
           "identity": "typed-value-tree; object identity is not represented"
@@ -749,7 +749,7 @@
         "schema": "plurimath.ruby-values/1",
         "producer": {
           "implementation": "plurimath-ruby",
-          "source_commit": "5a3108b38d828555d9f21811f8865a0a7b35b502",
+          "source_commit": "d728b70506d4566e5ddfd67bf5e17ed208482646",
           "runtime": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
           "codec_sha256": "e8beeb416dc646f57eed402168a46962ff425e8e5d0a6d11675f1d7e813241ce",
           "identity": "typed-value-tree; object identity is not represented"
@@ -892,7 +892,7 @@
         "schema": "plurimath.ruby-values/1",
         "producer": {
           "implementation": "plurimath-ruby",
-          "source_commit": "5a3108b38d828555d9f21811f8865a0a7b35b502",
+          "source_commit": "d728b70506d4566e5ddfd67bf5e17ed208482646",
           "runtime": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
           "codec_sha256": "e8beeb416dc646f57eed402168a46962ff425e8e5d0a6d11675f1d7e813241ce",
           "identity": "typed-value-tree; object identity is not represented"
@@ -1035,7 +1035,7 @@
         "schema": "plurimath.ruby-values/1",
         "producer": {
           "implementation": "plurimath-ruby",
-          "source_commit": "5a3108b38d828555d9f21811f8865a0a7b35b502",
+          "source_commit": "d728b70506d4566e5ddfd67bf5e17ed208482646",
           "runtime": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
           "codec_sha256": "e8beeb416dc646f57eed402168a46962ff425e8e5d0a6d11675f1d7e813241ce",
           "identity": "typed-value-tree; object identity is not represented"
@@ -1160,7 +1160,7 @@
         "schema": "plurimath.ruby-values/1",
         "producer": {
           "implementation": "plurimath-ruby",
-          "source_commit": "5a3108b38d828555d9f21811f8865a0a7b35b502",
+          "source_commit": "d728b70506d4566e5ddfd67bf5e17ed208482646",
           "runtime": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
           "codec_sha256": "e8beeb416dc646f57eed402168a46962ff425e8e5d0a6d11675f1d7e813241ce",
           "identity": "typed-value-tree; object identity is not represented"
@@ -1306,7 +1306,7 @@
         "schema": "plurimath.ruby-values/1",
         "producer": {
           "implementation": "plurimath-ruby",
-          "source_commit": "5a3108b38d828555d9f21811f8865a0a7b35b502",
+          "source_commit": "d728b70506d4566e5ddfd67bf5e17ed208482646",
           "runtime": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
           "codec_sha256": "e8beeb416dc646f57eed402168a46962ff425e8e5d0a6d11675f1d7e813241ce",
           "identity": "typed-value-tree; object identity is not represented"
@@ -1533,7 +1533,7 @@
         "schema": "plurimath.ruby-values/1",
         "producer": {
           "implementation": "plurimath-ruby",
-          "source_commit": "5a3108b38d828555d9f21811f8865a0a7b35b502",
+          "source_commit": "d728b70506d4566e5ddfd67bf5e17ed208482646",
           "runtime": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
           "codec_sha256": "e8beeb416dc646f57eed402168a46962ff425e8e5d0a6d11675f1d7e813241ce",
           "identity": "typed-value-tree; object identity is not represented"
@@ -1760,7 +1760,7 @@
         "schema": "plurimath.ruby-values/1",
         "producer": {
           "implementation": "plurimath-ruby",
-          "source_commit": "5a3108b38d828555d9f21811f8865a0a7b35b502",
+          "source_commit": "d728b70506d4566e5ddfd67bf5e17ed208482646",
           "runtime": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
           "codec_sha256": "e8beeb416dc646f57eed402168a46962ff425e8e5d0a6d11675f1d7e813241ce",
           "identity": "typed-value-tree; object identity is not represented"
@@ -1987,7 +1987,7 @@
         "schema": "plurimath.ruby-values/1",
         "producer": {
           "implementation": "plurimath-ruby",
-          "source_commit": "5a3108b38d828555d9f21811f8865a0a7b35b502",
+          "source_commit": "d728b70506d4566e5ddfd67bf5e17ed208482646",
           "runtime": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
           "codec_sha256": "e8beeb416dc646f57eed402168a46962ff425e8e5d0a6d11675f1d7e813241ce",
           "identity": "typed-value-tree; object identity is not represented"
@@ -2190,7 +2190,7 @@
         "schema": "plurimath.ruby-values/1",
         "producer": {
           "implementation": "plurimath-ruby",
-          "source_commit": "5a3108b38d828555d9f21811f8865a0a7b35b502",
+          "source_commit": "d728b70506d4566e5ddfd67bf5e17ed208482646",
           "runtime": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
           "codec_sha256": "e8beeb416dc646f57eed402168a46962ff425e8e5d0a6d11675f1d7e813241ce",
           "identity": "typed-value-tree; object identity is not represented"
@@ -2310,7 +2310,7 @@
         "schema": "plurimath.ruby-values/1",
         "producer": {
           "implementation": "plurimath-ruby",
-          "source_commit": "5a3108b38d828555d9f21811f8865a0a7b35b502",
+          "source_commit": "d728b70506d4566e5ddfd67bf5e17ed208482646",
           "runtime": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
           "codec_sha256": "e8beeb416dc646f57eed402168a46962ff425e8e5d0a6d11675f1d7e813241ce",
           "identity": "typed-value-tree; object identity is not represented"
@@ -2430,7 +2430,7 @@
         "schema": "plurimath.ruby-values/1",
         "producer": {
           "implementation": "plurimath-ruby",
-          "source_commit": "5a3108b38d828555d9f21811f8865a0a7b35b502",
+          "source_commit": "d728b70506d4566e5ddfd67bf5e17ed208482646",
           "runtime": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
           "codec_sha256": "e8beeb416dc646f57eed402168a46962ff425e8e5d0a6d11675f1d7e813241ce",
           "identity": "typed-value-tree; object identity is not represented"
@@ -2556,7 +2556,7 @@
         "schema": "plurimath.ruby-values/1",
         "producer": {
           "implementation": "plurimath-ruby",
-          "source_commit": "5a3108b38d828555d9f21811f8865a0a7b35b502",
+          "source_commit": "d728b70506d4566e5ddfd67bf5e17ed208482646",
           "runtime": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
           "codec_sha256": "e8beeb416dc646f57eed402168a46962ff425e8e5d0a6d11675f1d7e813241ce",
           "identity": "typed-value-tree; object identity is not represented"
