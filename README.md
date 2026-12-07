@@ -74,6 +74,14 @@ The same object accepts `profile: "base"` for the distinct Ruby NumberFormatter 
 the default profile is `standard`. Existing `formatterOptions=` calls still work. Passing
 both spellings raises `TypeError`. Settings never change process configuration.
 
+The locale symbols a number renders with follow the Ruby engine's own law: rhoella's
+CLDR data first, the native engine's generated table as the fallback. When the
+[`rhoella-cldr`](https://pypi.org/project/rhoella-cldr/) data package is installed,
+`initialize_facade()` attaches its data directory once per process and every locale
+answers through rhoella; without it the table answers. The package is optional (it
+needs Python 3.10), and attaching it is the one process-wide setting — rhoella's
+data path is the same in the Ruby engine.
+
 `plurimath.from_source_model(document)` validates an explicit
 `plurimath.ruby-values/1` document and returns a `SourceFormula`. Its `source_model`
 is a fresh typed snapshot; `source_profile` identifies the wire contract. Its writers
