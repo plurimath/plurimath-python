@@ -9,7 +9,7 @@ from plurimath import FacadeError, initialize_facade
 # The corpus generation the installed native build is held to: the sealed
 # legacy inputs, answered by the Ruby engine — corpus/provenance.json names
 # the oracle commit of every generation. The sealed files never move.
-GENERATION = "ruby-0.12.9"
+GENERATION = "ruby-0.12.12"
 
 
 class FullInstalledFacadeCorpus(unittest.TestCase):

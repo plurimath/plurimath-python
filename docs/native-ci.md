@@ -78,7 +78,7 @@ process, network and library-load events are refused.
 
 ## Current pin
 
-`ci/native-build.json` pins public plurimath-rs d58a7f6: c391496 — the plurimath
+`ci/native-build.json` pins public plurimath-rs 33c916c: c391496 — the plurimath
 0.12 writer parity of plurimath-rs#54–#57 (the quoted AsciiMath uncertainty
 call, operatorname for lcm and glb, a table's OMML delimiter order, OMML color
 run properties) — plus the enclosure refusals of plurimath-rs#58 (every
@@ -95,7 +95,12 @@ it) and the rhoella config path (plurimath-rs#62: the locale symbols are read
 through the `rhoella` crate's `number_format` once a `rhoella-cldr` data
 directory is attached — `initialize_facade()` attaches the installed package's
 — with the generated table as the fallback; the lock gains the `rhoella`
-crate, so `cargo_lock_sha256` moves), on top of the text follow-up. Its final
+crate, so `cargo_lock_sha256` moves), and the text entities of plurimath
+0.12.12 (plurimath-rs#63: a value-carrying Symbol and a Text write their
+characters, not the entity references a markup reader kept, in the LaTeX and
+AsciiMath writers alone — `&#xb0;C` is `°C` — while the MathML, OMML, HTML and
+UnicodeMath writers, the symbol tables and the lock are unchanged), on top of
+the text follow-up. Its final
 source seal is still pending on the Rust side, so the receipts keep
 `full_facade_complete` false. Readiness and merge need passing installed Linux
 and Windows evidence on this exact source and branch head.

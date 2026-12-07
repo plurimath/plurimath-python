@@ -1,13 +1,13 @@
 {
   "schema": "plurimath.python-public-native-build/1",
   "rust_toolchain": "1.95.0",
-  "source_status": "Integrated public plurimath-rs d58a7f6 (c391496 plus the enclosure refusals of plurimath 0.12 (plurimath-rs#58), the OMML conformance writers of 0.12.7 (plurimath-rs#59: CT_DPr and ctrlPr, groupChrPr, sPre order, ST_OnOff values, text runs), the escaped LaTeX left curly brace of 0.12.8 (plurimath-rs#60: Paren::Lcurly, as the right one is Paren::Rcurly), the signed zero exponent of 0.12.9 (plurimath-rs#61: exponent_sign plus covers a zero exponent) and the rhoella config path (plurimath-rs#62: the locale symbols read through rhoella's number_format once a CLDR data directory is attached, the generated table as the fallback; the lock gains the rhoella crate)). R's final source seal for this commit is pending; full_facade_complete stays false until it is sealed.",
+  "source_status": "Integrated public plurimath-rs 33c916c (c391496 plus the enclosure refusals of plurimath 0.12 (plurimath-rs#58), the OMML conformance writers of 0.12.7 (plurimath-rs#59: CT_DPr and ctrlPr, groupChrPr, sPre order, ST_OnOff values, text runs), the escaped LaTeX left curly brace of 0.12.8 (plurimath-rs#60: Paren::Lcurly, as the right one is Paren::Rcurly), the signed zero exponent of 0.12.9 (plurimath-rs#61: exponent_sign plus covers a zero exponent), the rhoella config path (plurimath-rs#62: the locale symbols read through rhoella's number_format once a CLDR data directory is attached, the generated table as the fallback; the lock gains the rhoella crate) and the text entities of 0.12.12 (plurimath-rs#63: a value-carrying Symbol and a Text write their characters, not the entity references a markup reader kept, in the LaTeX and AsciiMath writers alone; the lock is unchanged)). R's final source seal for this commit is pending; full_facade_complete stays false until it is sealed.",
   "sources": [
     {
       "id": "plurimath_rs",
       "repository": "https://github.com/plurimath/plurimath-rs",
-      "revision": "d58a7f6e0c61f8e732088edfc1c2df84ed345959",
-      "tree": "1b79d14e7da7321916ffa3b80a42bca16b21e3eb",
+      "revision": "33c916cf0fcac1f2c74a81f00fb41f15e06ae424",
+      "tree": "fdadf21d2ee9058f4a4cdc4e7f11d0f75d19a2ae",
       "path": "sources/plurimath-rs"
     }
   ],
@@ -21,7 +21,7 @@
         "quantity"
       ],
       "receipt_template": "ci/native-receipts/numeric.json",
-      "receipt_template_sha256": "4f14fefc0e5b55068189cdfa79def26f7836d6499661d253df903eed1a549996"
+      "receipt_template_sha256": "97c8b4f6cb4354df3da02272bdf6d22826e2f9636ed2579e36265a2c61de5a44"
     },
     "facade": {
       "source": "plurimath_rs",
@@ -30,7 +30,7 @@
       "cargo_lock_sha256": "62cff6545f7d4576d7cb143b27497df0ee740071c20a19568ede9b1a886c3cb0",
       "features": [],
       "receipt_template": "ci/native-receipts/facade.json",
-      "receipt_template_sha256": "3d0d34924e626ed3c50919f7d1842271ecdf7b935d8fb0230755a51de9137e20"
+      "receipt_template_sha256": "24fa2195427f6277a6c50a7a8eccddcc0295fb39ccb90a8e1a8aee57bd3c0261"
     }
   },
   "allowed_git_sources": [

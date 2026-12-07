@@ -1,5 +1,5 @@
 {
-  "source": "c576a88c0904d72a6f2520ab0b19ceb744b5ae8c",
+  "source": "ee9b1ce9481441584a34f5368f337f36da6725fd",
   "ruby": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
   "xml_engine": "Plurimath::XmlEngine::OxEngine",
   "rows": [
@@ -203,10 +203,10 @@
       },
       "writers": {
         "asciimath": {
-          "output": "mathbf(a&amp;b)"
+          "output": "mathbf(a&b)"
         },
         "latex": {
-          "output": "\\mathbf{a&amp;b}"
+          "output": "\\mathbf{a&b}"
         },
         "unicodemath": {
           "output": "\\mbfa&b"
@@ -1011,10 +1011,10 @@
       },
       "writers": {
         "asciimath": {
-          "output": "a&amp;b"
+          "output": "a&b"
         },
         "latex": {
-          "output": "a&amp;b"
+          "output": "a&b"
         },
         "unicodemath": {
           "output": "\\mbffraka&b"
@@ -1819,10 +1819,10 @@
       },
       "writers": {
         "asciimath": {
-          "output": "a&amp;b"
+          "output": "a&b"
         },
         "latex": {
-          "output": "a&amp;b"
+          "output": "a&b"
         },
         "unicodemath": {
           "output": "\\mbfita&b"
@@ -2627,10 +2627,10 @@
       },
       "writers": {
         "asciimath": {
-          "output": "a&amp;b"
+          "output": "a&b"
         },
         "latex": {
-          "output": "a&amp;b"
+          "output": "a&b"
         },
         "unicodemath": {
           "output": "\\mbfsansa&b"
@@ -3435,10 +3435,10 @@
       },
       "writers": {
         "asciimath": {
-          "output": "a&amp;b"
+          "output": "a&b"
         },
         "latex": {
-          "output": "a&amp;b"
+          "output": "a&b"
         },
         "unicodemath": {
           "output": "\\mbfscra&b"
@@ -4243,10 +4243,10 @@
       },
       "writers": {
         "asciimath": {
-          "output": "mathbb(a&amp;b)"
+          "output": "mathbb(a&b)"
         },
         "latex": {
-          "output": "\\mathbb{a&amp;b}"
+          "output": "\\mathbb{a&b}"
         },
         "unicodemath": {
           "output": "\\Bbba&b"
@@ -5051,10 +5051,10 @@
       },
       "writers": {
         "asciimath": {
-          "output": "mathfrak(a&amp;b)"
+          "output": "mathfrak(a&b)"
         },
         "latex": {
-          "output": "\\mathfrak{a&amp;b}"
+          "output": "\\mathfrak{a&b}"
         },
         "unicodemath": {
           "output": "\\mfraka&b"
@@ -5859,10 +5859,10 @@
       },
       "writers": {
         "asciimath": {
-          "output": "ii(a&amp;b)"
+          "output": "ii(a&b)"
         },
         "latex": {
-          "output": "\\mathit{a&amp;b}"
+          "output": "\\mathit{a&b}"
         },
         "unicodemath": {
           "output": "\\mita&b"
@@ -6670,10 +6670,10 @@
       },
       "writers": {
         "asciimath": {
-          "output": "mathtt(a&amp;b)"
+          "output": "mathtt(a&b)"
         },
         "latex": {
-          "output": "\\mathtt{a&amp;b}"
+          "output": "\\mathtt{a&b}"
         },
         "unicodemath": {
           "output": "ￗ(a&b)"
@@ -7478,10 +7478,10 @@
       },
       "writers": {
         "asciimath": {
-          "output": "rm(a&amp;b)"
+          "output": "rm(a&b)"
         },
         "latex": {
-          "output": "\\mathrm{a&amp;b}"
+          "output": "\\mathrm{a&b}"
         },
         "unicodemath": {
           "output": "\\mupa&b"
@@ -8286,10 +8286,10 @@
       },
       "writers": {
         "asciimath": {
-          "output": "mathsf(a&amp;b)"
+          "output": "mathsf(a&b)"
         },
         "latex": {
-          "output": "\\mathsf{a&amp;b}"
+          "output": "\\mathsf{a&b}"
         },
         "unicodemath": {
           "output": "\\msansa&b"
@@ -9094,10 +9094,10 @@
       },
       "writers": {
         "asciimath": {
-          "output": "a&amp;b"
+          "output": "a&b"
         },
         "latex": {
-          "output": "a&amp;b"
+          "output": "a&b"
         },
         "unicodemath": {
           "output": "\\mbfitsansa&b"
@@ -9902,10 +9902,10 @@
       },
       "writers": {
         "asciimath": {
-          "output": "a&amp;b"
+          "output": "a&b"
         },
         "latex": {
-          "output": "a&amp;b"
+          "output": "a&b"
         },
         "unicodemath": {
           "output": "\\mitsansa&b"
@@ -10710,10 +10710,10 @@
       },
       "writers": {
         "asciimath": {
-          "output": "mathcal(a&amp;b)"
+          "output": "mathcal(a&b)"
         },
         "latex": {
-          "output": "\\mathcal{a&amp;b}"
+          "output": "\\mathcal{a&b}"
         },
         "unicodemath": {
           "output": "\\mscra&b"
