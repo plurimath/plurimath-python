@@ -1,6 +1,6 @@
 {
-  "profile": "actual-Rubyc576-Standard-66/1",
-  "ruby_head": "c576a88c0904d72a6f2520ab0b19ceb744b5ae8c",
+  "profile": "actual-Rubyee9b-Standard-66/1",
+  "ruby_head": "ee9b1ce9481441584a34f5368f337f36da6725fd",
   "ruby": "ruby 4.0.7 (2026-09-15 revision 229531a6cf) +PRISM [arm64-darwin23]",
   "xml_engine": "Plurimath::XmlEngine::OxEngine",
   "source_sha256": "6c94b4dee742759d3c8faed6e85262077688efc53987a48df4b31dbeb8afca10",
