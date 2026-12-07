@@ -116,7 +116,16 @@ jobs:
           path: dist
       - name: Install the built wheel
         shell: bash
-        run: python -m pip install dist/*.whl 'pyyaml==6.0.3'
+        # The data package is installed here, online, so this leg's facade
+        # attaches rhoella-cldr's directory and every number below answers
+        # through rhoella; the offline installed legs run without it, on the
+        # generated table (plurimath#649: Plurimath MUST USE RHOELLA).
+        run: python -m pip install dist/*.whl 'pyyaml==6.0.3' 'rhoella-cldr==0.2.4'
+      - name: The locale symbols through rhoella — the data directory attached, the formatter references replayed
+        shell: bash
+        run: |
+          python -I -m unittest discover -s tests -p "test_facade_cldr_data.py" -v
+          python -I -m unittest discover -s tests -p "test_facade_profiles.py" -v
       - name: Replay the pinned corpus; listed rows only may differ
         shell: bash
         run: >

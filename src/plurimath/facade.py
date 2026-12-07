@@ -213,7 +213,46 @@ def initialize_facade():
     library = directory / expected
     if sha256(library.read_bytes()).hexdigest() != receipt.get("sha256"):
         raise FacadeUnavailableError("Bundled native format facade failed its integrity check")
-    return FacadeKernel(library)
+    kernel = FacadeKernel(library)
+    _attach_cldr_data(kernel)
+    return kernel
+
+
+# The locale-symbol authority's data directory is the native engine's one
+# process-wide setting, as rhoella's data path is in the Ruby engine; it is
+# attached once per process.
+_cldr_data_attached = False
+
+
+def _attach_cldr_data(kernel):
+    """Point the native locale-symbol authority at the installed rhoella-cldr data.
+
+    Plurimath MUST USE RHOELLA (plurimath#649): the gem's ``SymbolResolver``
+    reads each locale's number symbols from ``Rhoella.number_format`` first and
+    the hand table as the fallback. The native engine keeps the same law and
+    reads rhoella once a data directory is attached; this attaches the one the
+    ``rhoella-cldr`` package installs, when that package is installed and
+    carries its data. Without it — the package absent, or a source checkout
+    whose wheel-only data has not been laid down — the engine's generated CLDR
+    table answers, which is the gem's fallback. The package is not a
+    requirement: it needs Python 3.10, and this package supports 3.9.
+
+    Returns whether the data is attached. A facade that refuses the operation
+    raises, as a mismatched installation should.
+    """
+    global _cldr_data_attached
+    if _cldr_data_attached:
+        return True
+    try:
+        import rhoella_cldr
+    except ImportError:
+        return False
+    data_directory = getattr(rhoella_cldr, "PATH", None)
+    if not data_directory or not Path(data_directory).is_dir():
+        return False
+    kernel.request({"op": "cldr_data_dir", "path": str(data_directory)})
+    _cldr_data_attached = True
+    return True
 
 
 def parse(text, input_format, *, parse_options=_UNSET, **options):

@@ -1,9 +1,9 @@
 {
-  "native_source_commit": "8437cd3a9080e2bb10df433cec7e0e8d5dfa8e77",
-  "native_source_tree": "671df1f8e08aefb257cfcf5ea92c5d1e5768f085",
+  "native_source_commit": "d58a7f6e0c61f8e732088edfc1c2df84ed345959",
+  "native_source_tree": "1b79d14e7da7321916ffa3b80a42bca16b21e3eb",
   "repository": "https://github.com/plurimath/plurimath-rs",
-  "cargo_lock_sha256": "56ef665f6fbc1c029e016c9e5cec2498ea401397f47858d45a3f7d78bd4355ff",
-  "source_status": "Integrated public plurimath-rs 8437cd3 (c391496 plus the enclosure refusals of plurimath 0.12 (plurimath-rs#58), the OMML conformance writers of 0.12.7 (plurimath-rs#59: CT_DPr and ctrlPr, groupChrPr, sPre order, ST_OnOff values, text runs), the escaped LaTeX left curly brace of 0.12.8 (plurimath-rs#60: Paren::Lcurly, as the right one is Paren::Rcurly) and the signed zero exponent of 0.12.9 (plurimath-rs#61: exponent_sign plus covers a zero exponent)). R's final source seal for this commit is pending; full_facade_complete stays false until it is sealed.",
+  "cargo_lock_sha256": "62cff6545f7d4576d7cb143b27497df0ee740071c20a19568ede9b1a886c3cb0",
+  "source_status": "Integrated public plurimath-rs d58a7f6 (c391496 plus the enclosure refusals of plurimath 0.12 (plurimath-rs#58), the OMML conformance writers of 0.12.7 (plurimath-rs#59: CT_DPr and ctrlPr, groupChrPr, sPre order, ST_OnOff values, text runs), the escaped LaTeX left curly brace of 0.12.8 (plurimath-rs#60: Paren::Lcurly, as the right one is Paren::Rcurly), the signed zero exponent of 0.12.9 (plurimath-rs#61: exponent_sign plus covers a zero exponent) and the rhoella config path (plurimath-rs#62: the locale symbols read through rhoella's number_format once a CLDR data directory is attached, the generated table as the fallback; the lock gains the rhoella crate)). R's final source seal for this commit is pending; full_facade_complete stays false until it is sealed.",
   "component": "numeric",
   "manifest": "plurimath-numeric/Cargo.toml",
   "features": [
