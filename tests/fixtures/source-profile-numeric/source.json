@@ -1,7 +1,7 @@
 {
   "schema": "plurimath-python-source-fixture/1",
   "repository": "https://github.com/plurimath/plurimath-rs",
-  "commit": "33c916cf0fcac1f2c74a81f00fb41f15e06ae424",
+  "commit": "790e1c9a0cc360e009a5e050d6fd27e108b15912",
   "path": "plurimath-numeric/fixtures/",
   "files": {
     "source-profile-unitsdb-b210137.json": "a82918b9b32235f985bd69921642db812ee3b4681eb5691086b55635e17642cc",
